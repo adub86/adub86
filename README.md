@@ -1,12 +1,16 @@
-I like building things from scratch to figure out how they actually work. Currently going deep on ML.
+I like building things from scratch to figure out how they actually work. 
 
-Mostly interested in the weird questions — what does it mean for two ideas to be "similar" in 384 dimensions? What's actually happening when a model learns something? Working through those one build at a time.
+Currently going deep on ML.
+
+Mostly interested in the weird questions — what does it mean for two ideas to be "similar" in 384 dimensions? What's actually happening when a model learns something? 
+
+Working through it all one build at a time.
 
 ---
 
 ### Currently building
 
-**[Paper Reader](TBD)** — embeds ML paper abstracts, clusters them, lets you explore what's actually similar and why. Using sentence-transformers + KMeans. Still early but getting interesting.
+**[Paper Reader](TBD)** — embeds ML paper abstracts, clusters them, would let you explore what's actually similar and why. Likely to use sentence-transformers + KMeans. TBD.
 
 ---
 
